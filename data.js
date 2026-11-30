@@ -1,6 +1,6 @@
 // All the site's words and pictures live here. Edit this file to update the site; no other file needs changing.
 // Each project: its semester, title, one line, the sections of text (from the portfolio), and the portfolio pages
-// shown on its page (img/pages/pNN.jpg, NN = the PDF page).
+// shown on its page (img/pages/pNN.webp, NN = the PDF page).
 window.SITE = {
   name: "Raaya Rameez",
   role: "Architectural Design",
@@ -18,7 +18,7 @@ window.SITE = {
 
 window.PROJECTS = [
   {
-    no: 1, sem: "Semester 1", year: "Year 1", kind: "Hideout space", title: "Fortitude", card: "img/cards/project1.jpg",
+    no: 1, sem: "Semester 1", year: "Year 1", kind: "Hideout space", title: "Fortitude", card: "img/cards/project1.webp",
     line: "A compact hideout and relaxing space, elevated above the ground on a highly constrained site.",
     sections: [
       ["Location", "The site is on Boduthakurufaanu Magu in Malé, facing the Artificial Beach, beside Summer Beach Maldives, an assembly building and an abandoned building. The only way to reach it is from Boduthakurufaanu Magu."],
@@ -28,7 +28,7 @@ window.PROJECTS = [
     pages: [6, 7],
   },
   {
-    no: 2, sem: "Semester 2", year: "Year 1", kind: "Client house", title: "Idyllic", card: "img/cards/project2.jpg",
+    no: 2, sem: "Semester 2", year: "Year 1", kind: "Client house", title: "Idyllic", card: "img/cards/project2.webp",
     line: "A vacation house for a given client, set on a secluded island in the Maldives.",
     sections: [
       ["Location", "A very secluded site on K. Kaashidhoo, 86.4 km from Malé, mostly covered in vegetation, where very few people pass."],
@@ -38,7 +38,7 @@ window.PROJECTS = [
     pages: [8, 9],
   },
   {
-    no: 3, sem: "Semester 3", year: "Year 2", kind: "Mixed-use building", title: "The Lost Threshold", card: "img/cards/project3.jpg",
+    no: 3, sem: "Semester 3", year: "Year 2", kind: "Mixed-use building", title: "The Lost Threshold", card: "img/cards/project3.webp",
     line: "A five-storey mixed-use residential building in Malé, addressing a current issue within the area.",
     sections: [
       ["Site", "Henveiru, Malé: rich in history, central and calm, but with very old buildings, traffic congestion, little greenery and a fading cultural identity."],
@@ -48,7 +48,7 @@ window.PROJECTS = [
     pages: [10, 11, 12, 13, 14, 15, 16],
   },
   {
-    no: 4, sem: "Semester 4", year: "Year 2", kind: "Home stay", title: "The Living Past", card: "img/cards/project4.jpg",
+    no: 4, sem: "Semester 4", year: "Year 2", kind: "Home stay", title: "The Living Past", card: "img/cards/project4.webp",
     line: "Preserving traditional living and cultural identity through a contemporary interpretation of local architecture.",
     sections: [
       ["Site", "Kendhikulhudhoo is an island shaped by its local traditions, community lifestyle, natural surroundings and cultural heritage. The site is situated within the existing residential fabric, allowing the homestay to become part of the everyday life of the island rather than an isolated tourist destination."],
@@ -58,7 +58,7 @@ window.PROJECTS = [
     pages: [17, 18, 19, 20, 21, 22, 23, 24],
   },
   {
-    no: 5, sem: "Semester 5", year: "Year 3", kind: "Floating house", title: "Interlude", card: "img/cards/project5.jpg",
+    no: 5, sem: "Semester 5", year: "Year 3", kind: "Floating house", title: "Interlude", card: "img/cards/project5.webp",
     line: "Adaptable living spaces that harmonise human habitation with the surrounding marine environment.",
     sections: [
       ["Site", "Himmafushi, Kaafu Atoll. The analysis of access routes, currents, winds and the coastal surroundings informed the placement and orientation of the floating clusters, for connectivity, natural ventilation, sunlight and integration with the existing environment."],
@@ -68,7 +68,7 @@ window.PROJECTS = [
     pages: [25, 26, 27, 28, 29, 30, 31, 32],
   },
   {
-    no: 6, sem: "Semester 6", year: "Year 3", kind: "Multi-residential building", title: "The In-Between", card: "img/cards/project6.jpg",
+    no: 6, sem: "Semester 6", year: "Year 3", kind: "Multi-residential building", title: "The In-Between", card: "img/cards/project6.webp",
     line: "Housing in Villimalé through a multi-residential building.",
     sections: [
       ["Site", "Villimalé, Kaafu Atoll: a shaded, calm island whose life unfolds outdoors. The site sits at its edge, an empty, underused void; movement flows around it, not through it, leaving a gap in the island’s social fabric."],

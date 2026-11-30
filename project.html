@@ -43,7 +43,7 @@ document.getElementById("title").textContent = p.title;
 document.getElementById("meta").textContent = `${p.sem} · ${p.year} · ${p.kind}`;
 document.getElementById("line").textContent = p.line;
 document.getElementById("text").innerHTML = p.sections.map(([h, t]) => `<div><h4>${h}</h4><p>${t}</p></div>`).join("");
-const pages = p.pages.map((k) => `img/pages/p${String(k).padStart(2, "0")}.jpg`);
+const pages = p.pages.map((k) => `img/pages/p${String(k).padStart(2, "0")}.webp`);
 document.getElementById("pages").innerHTML = pages.map((src, i) =>
   `<button data-i="${i}"><img src="${src}" alt="${p.title}, portfolio page ${i + 1}" loading="lazy"></button>`).join("");
 const prev = P[n - 2], next = P[n];
